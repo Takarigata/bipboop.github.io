@@ -1,0 +1,244 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: transparent;
+    color: #eee;
+    overflow-x: hidden;
+}
+
+
+
+.container {
+    position: relative;
+    z-index: 2;
+}
+
+header {
+    text-align: center;
+    padding: 40px 0;
+}
+
+h1 {
+    font-size: 2.5em;
+    background: linear-gradient(45deg, #667eea, #764ba2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.main-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.left-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.button-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 15px;
+    max-height: 600px;
+    overflow-y: auto;
+    padding-right: 10px;
+}
+
+.button-grid::-webkit-scrollbar {
+    width: 8px;
+}
+
+.button-grid::-webkit-scrollbar-track {
+    background: #FF75A9;
+    border-radius: 10px;
+}
+
+.button-grid::-webkit-scrollbar-thumb {
+    background: #FF75A9;
+    border-radius: 10px;
+}
+
+.button-grid::-webkit-scrollbar-thumb:hover {
+    background: #FF75A9;
+}
+
+.grid-button {
+    padding: 12px 8px;
+    background: #FF75A9;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 15px #FF75A9;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.mute {
+    padding: 12px 8px;
+    background: #FF75A9;
+    border: none;
+    float: right;
+    border-radius: 8px;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 15px #FF75A9;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin: 0 20px;
+}
+
+.grid-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px #FF75A9;
+}
+
+.grid-button:active {
+    transform: translateY(0);
+}
+
+.button-container {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.skybox-container {
+    position: fixed;     
+    top: 0;
+    left: 0;
+    width: 100vw;         
+    height: 100vh;        
+    z-index: 0;          
+    overflow: hidden;
+}
+
+#skyboxCanvas {
+    width: 100vw;
+    height: 100vh;
+    display: block;
+}
+
+
+.model-container {
+    position: relative;
+    width: 80%;
+    height: 650px;
+    background: rgba(255, 255, 255, 0);
+    overflow: hidden;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.input-section {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 30px;
+    position: fixed;
+    bottom: 0px;
+    width: 100vw;
+
+}
+
+.input-group {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.text-input {
+    flex: 1;
+    padding: 15px 20px;
+    background: #FF75A9;
+    border: 2px solid #FF75A9;
+    border-radius: 10px;
+    color: rgb(255, 255, 255);
+    font-size: 16px;
+    transition: border-color 0.3s;
+    cursor: default;
+}
+
+.text-input:focus {
+    outline: none;
+    /* border-color: #667eea; */
+}
+
+.text-input::placeholder {
+    color: rgb(255, 255, 255);
+}
+
+.text-input{
+    cursor: default;
+    background: #8FD6CE;
+}
+
+.submit-button {
+    padding: 15px 40px;
+    background: #FF75A9;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.controls{
+    flex: 1;
+    padding: 15px 20px;
+    background: #8FD6CE;
+    border: 2px solid #8FD6CE;;
+    border-radius: 10px;
+    color: rgb(255, 255, 255);
+    /* -webkit-text-stroke: 1px #ffffff; */
+    font-size: 32px;
+    transition: border-color 0.3s;
+    cursor: default;
+}
+
+.submit-button:hover {
+    transform: translateY(-2px);
+    box-shadow: #FF75A9;
+}
+
+.submit-button:active {
+    transform: translateY(0);
+}
+
+.controls {
+    margin-top: 15px;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+@media (max-width: 968px) {
+    .main-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .button-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BipBoop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="skybox-container">
+        <canvas id="skyboxCanvas"></canvas>
+    </div>
+    <div class="container">
+        <header>
+             <button class="mute" onclick="ToggleAudio()">Mute</button>
+        </header>
+        
+
+        <div class="main-content">
+            <div class="left-panel">
+                
+                
+                <div class="button-grid">
+                    <button class="grid-button" onclick="handleButtonClick(1)">Button 1</button>
+                    <button class="grid-button" onclick="handleButtonClick(2)">Button 2</button>
+                    <button class="grid-button" onclick="handleButtonClick(3)">Button 3</button>
+                    <button class="grid-button" onclick="handleButtonClick(4)">Button 4</button>
+                    <button class="grid-button" onclick="handleButtonClick(5)">Button 5</button>
+                    <button class="grid-button" onclick="handleButtonClick(6)">Button 6</button>
+                </div>
+            </div>
+
+            <div class="model-container">
+                <canvas id="modelCanvas"></canvas>
+                
+            </div>
+        </div>
+
+        <div class="input-section">
+            <div class="input-group">
+                <input type="text" class="text-input" id="userInput" placeholder="Your phrase will appear here...">
+                <!-- <input type="range" min="50" max="2000" value="50" class="slider" id="myRange"> -->
+                <button class="submit-button" onclick="playPhrase()">▶ Play Phrase</button>
+                <button class="submit-button" onclick="clearPhrase()">🗑 Clear</button>
+                <button class="submit-button" onclick="openSteamPage()">Buy The Game ( you really should)</button>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
