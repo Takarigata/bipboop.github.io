@@ -41,6 +41,11 @@ function openSteamPage()
     // alert("PROUT");
     window.open("https://store.steampowered.com/app/3370870/Berry_Bury_Berry/", '_blank').focus();
 }
+function openGithub()
+{
+    // alert("PROUT");
+    window.open("https://github.com/Takarigata/bipboop.github.io", '_blank').focus();
+}
 const skyboxGeometry = new THREE.SphereGeometry(500, 60, 40);
 
 const loaderTex = new THREE.TextureLoader();
